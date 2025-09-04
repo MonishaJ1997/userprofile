@@ -1,0 +1,12 @@
+
+
+<h2>{{ user.username }}'s Profile</h2>
+<p><strong>Email:</strong> {{ user.email }}</p>
+<p><strong>Bio:</strong> {{ user.profile.bio }}</p>
+
+{% if user.profile.avatar %}
+  <img src="{{ user.profile.avatar.url }}" alt="Avatar" width="150" height="150">
+{% else %}
+  <p>No avatar uploaded yet.</p>
+{% endif %}
+
